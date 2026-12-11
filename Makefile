@@ -1,0 +1,5 @@
+
+.PHONY: serve
+
+serve:
+	livereload .
